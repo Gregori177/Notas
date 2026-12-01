@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+
+header {
+    background-color: rgb(12, 12, 196);
+    display: flex;
+    align-items: center;
+    height: 90px;
+    padding: 10px 30px;
+    gap: 20px;
+}
+
+header h1 {
+    color: white;
+    font-size: 28px;
+}
+
+header img {
+    width: 100px;
+    height: 75px;
+}
+input {
+    width: 90%;
+    max-width: 400px;
+    padding: 10px;
+    margin: 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+button {
+    background-color: rgb(12, 12, 196);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+    font-size: large;
+}
+#resultado {
+    margin: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+h2 {
+    margin: 20px;
+    color: rgb(12, 12, 196);
+}
+
+#listaAlunos {
+    margin: 20px;
+}
+
+#listaAlunos div {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+#listaAlunos h3 {
+    color: rgb(12, 12, 196);
+    margin-bottom: 10px;
+}
+
+#listaAlunos p {
+    margin: 8px 0;
+}
+
+header {
+    height: auto;
+    padding: 10px;
+}
+
+header img {
+    width: 65px;
+    height: 60px;
+    margin: 0;
+}
+
+header h1 {
+    font-size: 19px;
+}
+
+input {
+    width: 90%;
+}
