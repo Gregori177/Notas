@@ -45,7 +45,7 @@ button {
     padding: 10px 20px;
     margin: 20px;
     border-radius: 5px;
-    cursor: pointer;
+    
 }
 
 button:hover {
@@ -55,7 +55,7 @@ button:hover {
 #resultado {
     margin: 20px;
     font-size: 18px;
-    font-weight: bold;
+    
 }
 
 
